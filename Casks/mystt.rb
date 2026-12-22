@@ -21,7 +21,7 @@ cask "mystt" do
 
   caveats <<~EOS
     MySTT is not notarized by Apple, so macOS blocks the first launch.
-    Open it once, then click "Open Anyway" in System Settings > Privacy & Security.
-    Allow Microphone and Accessibility when macOS asks.
+    Open it and click "Done" in the warning, not "Move to Trash".
+    Then click "Open Anyway" in System Settings > Privacy & Security.
   EOS
 end
