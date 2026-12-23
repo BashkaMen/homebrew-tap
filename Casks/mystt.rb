@@ -1,6 +1,6 @@
 cask "mystt" do
-  version "0.1.0"
-  sha256 "621445d54a0bab06c419540dec8f488b978ab972651d4a7afa636466d7d73d8e"
+  version "0.1.1"
+  sha256 "bea4751c6441aa84758d99476b1ac278c4a073cd22762176273a087881827d56"
 
   url "https://github.com/BashkaMen/my-stt/releases/download/v#{version}/MySTT-#{version}.zip"
   name "MySTT"
